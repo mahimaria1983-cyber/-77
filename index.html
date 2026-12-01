@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>مطاردة الشرطة 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-label="لعبة مطاردة الشرطة">
+<canvas id="game"></canvas>
+<div class="hud"><div class="pill">🏁 المسافة <strong id="distance">0</strong> م</div><div class="pill">🚓 مستوى المطاردة <div id="heatWrap"><div id="heat"></div></div></div><div class="pill">⭐ أفضل نتيجة <strong id="best">0</strong></div></div>
+<div class="overlay" id="overlay"><div class="card"><div class="badge">لعبة قيادة ثلاثية الأبعاد</div><h1 id="title">اهرب من الشرطة!</h1><p id="message">قد سيارتك على الطريق السريع، تفادَ السيارات والحواجز، وحاول البقاء بعيدًا عن سيارة الشرطة لأطول وقت ممكن.</p><button class="primary" id="start">ابدأ المطاردة 🚗</button><p class="small">التحكم: الأسهم أو A / D — وعلى الهاتف استخدم الأزرار</p></div></div>
+<div class="controls"><div class="pad"><button class="ctrl" id="left" aria-label="يسار">◀</button><button class="ctrl" id="right" aria-label="يمين">▶</button></div><div class="pad"><button class="ctrl gas" id="boost" aria-label="تسريع">⚡<br>تسريع</button></div></div>
+<div class="tip" id="tip">حرّك سيارتك يمينًا ويسارًا لتفادي المرور</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
